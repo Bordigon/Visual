@@ -2,7 +2,7 @@ name: Deploy Vite to GitHub Pages
 
 on:
   push:
-    branches: ["master"] 
+    branches: ["master", "prueba"] 
 permissions:
   contents: read
   pages: write
